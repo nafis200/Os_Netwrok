@@ -1,0 +1,15 @@
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/bin/Debug/net8.0/NetworkOSLogger
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/bin/Debug/net8.0/NetworkOSLogger.deps.json
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/bin/Debug/net8.0/NetworkOSLogger.runtimeconfig.json
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/bin/Debug/net8.0/NetworkOSLogger.dll
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/bin/Debug/net8.0/NetworkOSLogger.pdb
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.GeneratedMSBuildEditorConfig.editorconfig
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.AssemblyInfoInputs.cache
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.AssemblyInfo.cs
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.csproj.CoreCompileInputs.cache
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.sourcelink.json
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.dll
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/refint/NetworkOSLogger.dll
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.pdb
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/NetworkOSLogger.genruntimeconfig.cache
+/media/nafis-ahamed/OS/CPS/os_network/NetworkOSLogger/obj/Debug/net8.0/ref/NetworkOSLogger.dll
